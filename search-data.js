@@ -8329,7 +8329,7 @@ S「！？　話を聞けと――」
   {
     title: "基本プロフィール",
     url: "https://erla.jp/fwfw_watage/blog/409438/843774/ps",
-    tags: "設定, / 弊サイト限定",
+    tags: "設定, 弊サイト限定",
     keywords: `ジョブや年齢、性格、容姿など。誰得なスキル想定まで。
 【名前】
 ミトス（Mythos）
